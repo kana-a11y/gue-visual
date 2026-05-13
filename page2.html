@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>測試用 HTML 頁面</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: #3498db;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+        }
+        .alert {
+            background: #e8f5e9;
+            border: 1px solid #4caf50;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        button {
+            padding: 12px 24px;
+            font-size: 16px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        button:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        th {
+            background: #f8f9fa;
+        }
+        .card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✅ 測試用 HTML 頁面PAGE 2</h1>
+        <p style="text-align:center; color:#666;">這是一個完整的測試用 HTML 範例，包含常見元素</p>
+
+        <div class="alert">
+            <strong>成功！</strong> 頁面已正確載入。
+        </div>
+
+        <h2>1. 文字與標題</h2>
+        <p>這是一段普通的段落文字，用來測試排版與中文字顯示。</p>
+        <p><strong>粗體文字</strong>、<em>斜體文字</em>、<u>底線文字</u>、<del>刪除線文字</del></p>
+
+        <h2>2. 按鈕與互動</h2>
+        <button onclick="showAlert()">點擊我彈出訊息</button>
+        <button onclick="changeColor(this)" style="margin-left:10px;">變換顏色</button>
+
+        <h2>3. 清單</h2>
+        <ul>
+            <li>第一個項目</li>
+            <li>第二個項目</li>
+            <li>第三個項目，包含子清單：
+                <ul>
+                    <li>子項目 A</li>
+                    <li>子項目 B</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h2>4. 表格</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>姓名</th>
+                    <th>年齡</th>
+                    <th>職業</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>張小明</td>
+                    <td>28</td>
+                    <td>工程師</td>
+                </tr>
+                <tr>
+                    <td>李美華</td>
+                    <td>35</td>
+                    <td>設計師</td>
+                </tr>
+                <tr>
+                    <td>王大偉</td>
+                    <td>42</td>
+                    <td>產品經理</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>5. 卡片與其他元素</h2>
+        <div class="card">
+            <h3>這是卡片標題</h3>
+            <p>這裡可以放任何內容，例如圖片、表單或其他 HTML 元素。</p>
+        </div>
+
+        <h2>6. 表單</h2>
+        <form>
+            <label>姓名：</label><br>
+            <input type="text" placeholder="請輸入姓名" style="padding:8px; width:300px; margin-bottom:10px;"><br>
+            
+            <label>性別：</label><br>
+            <input type="radio" name="gender"> 男　 
+            <input type="radio" name="gender"> 女<br><br>
+            
+            <button type="button" onclick="alert('表單提交成功！（測試用）')">提交</button>
+        </form>
+
+        <hr>
+        <p style="text-align:center; color:#999; font-size:14px;">
+            此頁面僅供測試使用 • 生成於 2026
+        </p>
+		<a href="index.html">go to page 1 </a>
+    </div>
+
+    <script>
+        function showAlert() {
+            alert("🎉 你好！這是 JavaScript 彈窗測試。");
+        }
+
+        function changeColor(btn) {
+            const colors = ['#e74c3c', '#2ecc71', '#f1c40f', '#9b59b6'];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            btn.style.background = randomColor;
+        }
+
+        // 頁面載入完成提示
+        window.onload = function() {
+            console.log("%c測試 HTML 頁面已成功載入！", "color: #3498db; font-size: 16px;");
+        };
+    </script>
+</body>
+</html>
